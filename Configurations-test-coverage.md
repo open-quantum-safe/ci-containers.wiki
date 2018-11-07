@@ -4,6 +4,7 @@ This page describes the tested configurations of OQS and the derived projects.
 | OS         | Compiler |nist-branch | master    | Tested by | Date       |
 |------------|----------|------------|-----------|-----------|------------|
 | Windows 10 | VS 2017  | n/a        | 0.1.0 RC2 | Christian | 2018-11-07 |
+| Ubuntu18.04.1 LTS | gcc | 0.1.0 RC2 | 0.1.0 RC2 | Christian | 2018-11-07 |
 
 # OpenSSL
 Results of running the OpenSSL [integration test script](https://github.com/open-quantum-safe/testing/tree/master/integration/oqs_openssl) for linux/mac, manual testing on Windows.
@@ -12,11 +13,13 @@ Results of running the OpenSSL [integration test script](https://github.com/open
 | OS         | Compiler |nist-branch | master    | Tested by | Date       |
 |------------|----------|------------|-----------|-----------|------------|
 | Windows 10 | VS 2017  | n/a        | 0.1.0 RC2 **FAILED** | Christian | 2018-11-07 |
+| Ubuntu18.04.1 LTS | gcc | 0.1.0 RC2 | 0.1.0 RC2 | Christian | 2018-11-07 |
 
 ## 1.1.1
 | OS         | Compiler |nist-branch | master    | Tested by | Date       |
 |------------|----------|------------|-----------|-----------|------------|
 | Windows 10 | VS 2017  | n/a        | 0.1.0 RC2 | Christian | 2018-11-07 |
+| Ubuntu18.04.1 LTS | gcc | 0.1.0 RC2 | 0.1.0 RC2 | Christian | 2018-11-07 |
 
 # OpenSSH
 
