@@ -12,7 +12,7 @@ Results of running the OpenSSL [integration test script](https://github.com/open
 ## 1.0.2
 | OS         | Compiler |nist-branch | master    | Tested by | Date       |
 |------------|----------|------------|-----------|-----------|------------|
-| Windows 10 | VS 2017  | n/a        | 0.1.0 RC2 **FAILED** | Christian | 2018-11-07 |
+| Windows 10 | VS 2017  | n/a        | 0.1.0 RC2 <span style="color:red">**FAILED**</span> | Christian | 2018-11-07 |
 | Ubuntu18.04.1 LTS | gcc v5 | 0.1.0 RC2 | 0.1.0 RC2 | Christian | 2018-11-07 |
 
 ## 1.1.1
