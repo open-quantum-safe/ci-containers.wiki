@@ -30,3 +30,4 @@ Results of running the OpenSSH [integration test script](https://github.com/open
 |--------------|-----------|-------------|----------|-----------|------------|----------|
 | Ubuntu16.04  | gcc-7.3.0 | a873dc55    | e4bce8b3 | Eric      | 2018-11-07 |          |
 | AL2          | gcc-7.3.1 | a873dc55    | e4bce8b3 | Eric      | 2018-11-07 |          |
+| Lubuntu 16.04.5 | gcc-5, 5.4.0 | 808e8bae | e4bce8b3 | Ben | 2018-11-08 | PASS, runtime 6m21s |
