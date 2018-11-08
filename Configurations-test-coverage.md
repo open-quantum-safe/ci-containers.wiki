@@ -14,6 +14,7 @@ Results of running the OpenSSL [integration test script](https://github.com/open
 |------------|----------|------------|-----------|-----------|------------|----------|
 | Windows 10 | VS 2017  | n/a        | 0.1.0 RC2 | Christian | 2018-11-07 |          |
 | Ubuntu18.04.1 LTS | gcc v5 | 0.1.0 RC2 | 0.1.0 RC2 | Christian | 2018-11-07 |          |
+| Lubuntu 16.04.5 | gcc-5, 5.4.0 | 808e8bae | e4bce8b3 | Ben | 2018-11-08 | PASS |
 
 ## 1.1.1
 | OS                | Compiler  | nist-branch | master    | Tested by | Date       | Comments |
@@ -21,6 +22,7 @@ Results of running the OpenSSL [integration test script](https://github.com/open
 | Windows 10        | VS 2017   | n/a         | 0.1.0 RC2 | Christian | 2018-11-07 |          |
 | Ubuntu18.04.1 LTS | gcc v5    | 0.1.0 RC2   | 0.1.0 RC2 | Christian | 2018-11-07 |          |
 | Ubuntu16.04       | gcc-7.3.0 | a873dc55    | e4bce8b3  | Eric      | 2018-11-07 |          |
+| Lubuntu 16.04.5 | gcc-5, 5.4.0 | 808e8bae | e4bce8b3 | Ben | 2018-11-08 | PASS |
 
 # OpenSSH
 
